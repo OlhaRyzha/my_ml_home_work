@@ -57,6 +57,7 @@ linked Drive folder, so those examples need the course datasets before running.
 | `paths` | Canonical filesystem paths (`RAW_DATA_DIR`, `PROCESSED_DATA_DIR`) |
 | `eda` | Missing-value summaries, IQR outlier bounds, feature bucketing |
 | `metrics` | Evaluation metrics (RMSE) |
+| `time_series` | Neural time-series training and RMSE evaluation |
 | `modeling` | Linear-regression training and coefficient inspection |
 | `classification` | Classifier construction, prediction, and score comparisons |
 | `preprocessing` | Column selection, stratified splitting, train-fitted scaling/encoding |
