@@ -63,6 +63,7 @@ from ml_homework.text import (
     filter_sentiment_tokens,
     fit_count_vectorizer,
 )
+from ml_homework.time_series import evaluate_rmse, fit_return_loss
 from ml_homework.visualization.classification import (
     compute_auroc_and_build_roc,
     evaluate_multiclass_model,
@@ -76,9 +77,11 @@ __all__ = [
     "summarize_standardized_clusters",
     "top_loadings",
     "evaluate_kmeans",
+    "evaluate_rmse",
     "fit_kmeans",
     "fit_pca_kmeans",
     "fit_tsne_embedding",
+    "fit_return_loss",
     "plot_elbow",
     "plot_customer_clusters",
     "DATA_DIR",
